@@ -12,7 +12,7 @@ Before:
 
 Projects:
 - [dream-safety](https://github.com/MastaNerd/Dream-Safety)
-- [denominator-eval]((https://github.com/MastaNerd/denominator-selection-eval))
+- [denominator-eval](https://github.com/MastaNerd/denominator-selection-eval)
 - [pdf-labeler](https://github.com/MastaNerd/PDField)
 
 [LinkedIn](https://www.linkedin.com/in/vibhush-sivakumar-6a909a329/) · vsivakumar43@gatech.edu
