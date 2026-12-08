@@ -12,7 +12,7 @@ Before:
 
 Projects:
 - [dream-safety](https://github.com/MastaNerd/Dream-Safety) 
-    [Create-X Link](https://create-x.gatech.edu/node/11681)
+    \ [Create-X Link](https://create-x.gatech.edu/node/11681)
 - [denominator-eval](https://github.com/MastaNerd/denominator-selection-eval)
 - [pdf-labeler](https://github.com/MastaNerd/PDField)
 
