@@ -1,16 +1,18 @@
-## Hi there 👋
+## Vibhush Sivakumar
 
-<!--
-**MastaNerd/mastanerd** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+CS at Georgia Tech, graduating Dec 2027.
 
-Here are some ideas to get you started:
+Right now:
+- Doing robotics research at the SAFE Lab (LiDAR SLAM and stereo vision on an off-road robot)
+- Venture Intern at Atlanta Ventures and GTF Ventures
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Before:
+- Started Dream Safety, which detected weapons on school security cameras. Went through Create-X and ran pilots with schools in Boston and Atlanta.
+- Built an eval suite testing whether AI agents get data science metrics right.
+
+Projects:
+- [dream-safety](LINK)
+- [denominator-eval](LINK)
+- [pdf-labeler](LINK)
+
+[LinkedIn](https://linkedin.com/in/vibhush) · vsivakumar43@gatech.edu
