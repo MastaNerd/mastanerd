@@ -11,8 +11,8 @@ Before:
 - Built an eval suite testing whether AI agents get data science metrics right.
 
 Projects:
-- [dream-safety](LINK)
-- [denominator-eval](LINK)
-- [pdf-labeler](LINK)
+- [dream-safety](https://github.com/MastaNerd/Dream-Safety)
+- [denominator-eval]((https://github.com/MastaNerd/denominator-selection-eval))
+- [pdf-labeler](https://github.com/MastaNerd/PDField)
 
-[LinkedIn](https://linkedin.com/in/vibhush) · vsivakumar43@gatech.edu
+[LinkedIn](https://www.linkedin.com/in/vibhush-sivakumar-6a909a329/) · vsivakumar43@gatech.edu
