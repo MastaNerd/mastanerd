@@ -11,7 +11,8 @@ Before:
 - Built an eval suite testing whether AI agents get data science metrics right.
 
 Projects:
-- [dream-safety](https://github.com/MastaNerd/Dream-Safety) [Create-X Link](https://create-x.gatech.edu/node/11681)
+- [dream-safety](https://github.com/MastaNerd/Dream-Safety) 
+    [Create-X Link](https://create-x.gatech.edu/node/11681)
 - [denominator-eval](https://github.com/MastaNerd/denominator-selection-eval)
 - [pdf-labeler](https://github.com/MastaNerd/PDField)
 
